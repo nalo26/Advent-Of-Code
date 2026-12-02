@@ -6,46 +6,55 @@ It will be public at any time of the year, except from the 1st to the 25th of de
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 238/524 ⭐
+  Advent of Code - 242/554 ⭐
 </h1>
+<h1 align="center">
+  2026 - 4 ⭐ - Python
+</h1>
+<a href="2026/day1.py">
+  <img src=".aoc_tiles/tiles/2026/01.gif" width="203px">
+</a>
+<a href="2026/day2.py">
+  <img src=".aoc_tiles/tiles/2026/02.gif" width="203px">
+</a>
 <h1 align="center">
   2025 - 24 ⭐ - Python
 </h1>
 <a href="2025/day1.py">
-  <img src=".aoc_tiles/tiles/2025/01.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/01.gif" width="203px">
 </a>
 <a href="2025/day2.py">
-  <img src=".aoc_tiles/tiles/2025/02.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/02.gif" width="203px">
 </a>
 <a href="2025/day3.py">
-  <img src=".aoc_tiles/tiles/2025/03.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/03.gif" width="203px">
 </a>
 <a href="2025/day4.py">
-  <img src=".aoc_tiles/tiles/2025/04.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/04.gif" width="203px">
 </a>
 <a href="2025/day5.py">
-  <img src=".aoc_tiles/tiles/2025/05.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/05.gif" width="203px">
 </a>
 <a href="2025/day6.py">
-  <img src=".aoc_tiles/tiles/2025/06.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/06.gif" width="203px">
 </a>
 <a href="2025/day7.py">
-  <img src=".aoc_tiles/tiles/2025/07.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/07.gif" width="203px">
 </a>
 <a href="2025/day8.py">
-  <img src=".aoc_tiles/tiles/2025/08.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/08.gif" width="203px">
 </a>
 <a href="2025/day9.py">
-  <img src=".aoc_tiles/tiles/2025/09.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/09.gif" width="203px">
 </a>
 <a href="2025/day10.py">
-  <img src=".aoc_tiles/tiles/2025/10.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/10.gif" width="203px">
 </a>
 <a href="2025/day11.py">
-  <img src=".aoc_tiles/tiles/2025/11.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/11.gif" width="203px">
 </a>
 <a href="2025/day12.py">
-  <img src=".aoc_tiles/tiles/2025/12.gif" width="161px">
+  <img src=".aoc_tiles/tiles/2025/12.gif" width="203px">
 </a>
 <h1 align="center">
   2024 - 47 ⭐ - Python
