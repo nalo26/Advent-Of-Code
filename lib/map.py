@@ -84,7 +84,7 @@ class Map[T]:
         return Map([row for row in zip(*self.grid[::-1])])
 
     def __str__(self) -> str:
-        return "\n".join("".join(row) for row in self.grid)
+        return "\n".join("".join(str(cell) for cell in row) for row in self.grid)
 
     def __repr__(self) -> str:
         return f"Map({self.grid})"
