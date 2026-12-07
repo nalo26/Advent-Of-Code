@@ -6,6 +6,10 @@ class Position:
         self.x = x
         self.y = y
 
+    @classmethod
+    def from_tuple(cls, val: tuple[int, int]) -> "Position":
+        return Position(val[0], val[1])
+
     def __add__(self, other: "Position" | Tuple[int, int]) -> "Position":
         if isinstance(other, Position):
             return Position(self.x + other.x, self.y + other.y)
@@ -23,6 +27,12 @@ class Position:
         if isinstance(other, Position):
             return abs(self.x - other.x) + abs(self.y - other.y)
         return abs(self.x - other[0]) + abs(self.y - other[1])
+
+    def between(self, other: "Position" | Tuple[int, int]) -> "Position":
+        if isinstance(other, tuple):
+            other = Position(other)
+        vec = self - other
+        return other + Position(vec.x // 2, vec.y // 2)
 
     def __repr__(self) -> str:
         return f"Position({self.x}, {self.y})"
