@@ -104,6 +104,16 @@ class Map[T]:
             for x, cell in enumerate(row):
                 yield Position(x, y), cell
 
+    def __eq__(self, other: object) -> bool:
+        if not isinstance(other, Map):
+            return False
+        if self.height != other.height or self.width != other.width:
+            return False
+        for (_, v), (_, o) in zip(self, other):
+            if v != o:
+                return False
+        return True
+
     @property
     def height(self) -> int:
         return len(self.grid)
