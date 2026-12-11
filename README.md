@@ -6,10 +6,10 @@ It will be public at any time of the year, except from the 1st to the 25th of de
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 254/570 ⭐
+  Advent of Code - 255/572 ⭐
 </h1>
 <h1 align="center">
-  2026 - 16 ⭐ - Python
+  2026 - 17 ⭐ - Python
 </h1>
 <a href="2026/day1.py">
   <img src=".aoc_tiles/tiles/2026/01.gif" width="203px">
@@ -40,6 +40,9 @@ It will be public at any time of the year, except from the 1st to the 25th of de
 </a>
 <a href="2026/day10.py">
   <img src=".aoc_tiles/tiles/2026/10.gif" width="203px">
+</a>
+<a href="2026/day11.py">
+  <img src=".aoc_tiles/tiles/2026/11.gif" width="203px">
 </a>
 <h1 align="center">
   2025 - 24 ⭐ - Python
