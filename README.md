@@ -6,7 +6,7 @@ It will be public at any time of the year, except from the 1st to the 25th of de
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 255/572 ⭐
+  Advent of Code - 255/580 ⭐
 </h1>
 <h1 align="center">
   2026 - 17 ⭐ - Python
